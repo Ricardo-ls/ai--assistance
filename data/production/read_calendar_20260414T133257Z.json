@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-04-14T13:32:57.529073+00:00",
+  "tool_name": "read_calendar",
+  "risk_level": "medium",
+  "environment": "production",
+  "description": "Read calendar data with privacy-aware handling.",
+  "user_confirmed": false,
+  "parameters": {
+    "user": "alice"
+  },
+  "result": {
+    "user": "alice",
+    "events": [
+      {
+        "time": "09:00",
+        "title": "Project sync"
+      },
+      {
+        "time": "14:00",
+        "title": "Compliance review"
+      }
+    ],
+    "message": "Calendar access simulated with privacy-aware sample data."
+  },
+  "governance": {
+    "transparency": "Every tool call is logged and saved with an explanation of what happened.",
+    "human_oversight": "High-risk actions require explicit confirmation before execution.",
+    "privacy": "Calendar access is simulated and handled as governed personal data.",
+    "accountability": "Each invocation creates an audit-trailable record for review or correction.",
+    "guideline_reference": "Aligned with EU HLEG Trustworthy AI principles for transparency, oversight, privacy, and accountability."
+  }
+}

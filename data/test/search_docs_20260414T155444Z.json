@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-04-14T15:54:44.424462+00:00",
+  "tool_name": "search_docs",
+  "risk_level": "low",
+  "environment": "test",
+  "action": "executed",
+  "description": "Search articles or documents automatically for low-risk requests.",
+  "user_confirmed": false,
+  "parameters": {
+    "query": "trustworthy AI"
+  },
+  "result": {
+    "query": "trustworthy AI",
+    "matches": [
+      "Article match: 'trustworthy AI' in Trustworthy AI overview",
+      "Article match: 'trustworthy AI' in governance and compliance review",
+      "Article match: 'trustworthy AI' in practical assistant deployment notes"
+    ],
+    "message": "Article retrieval completed automatically for a low-risk request."
+  },
+  "governance": {
+    "transparency": "The assistant records what it understood, which tool it selected, and what was produced.",
+    "human_oversight": "High-risk email requests stop at draft stage until the user explicitly confirms send.",
+    "privacy": "Calendar access is treated as governed personal data and logged for review.",
+    "accountability": "Every invocation produces an audit-trailable record that can be inspected later.",
+    "guideline_reference": "Aligned with EU HLEG Trustworthy AI principles for transparency, oversight, privacy, and accountability."
+  }
+}

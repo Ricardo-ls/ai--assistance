@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-04-14T13:40:23.446620+00:00",
+  "tool_name": "search_docs",
+  "risk_level": "low",
+  "environment": "test",
+  "description": "Search internal documents in a low-risk simulation.",
+  "user_confirmed": false,
+  "parameters": {
+    "query": "plain text demo"
+  },
+  "result": {
+    "query": "plain text demo",
+    "matches": [
+      "Simulated document hit for 'plain text demo' in policy handbook",
+      "Simulated document hit for 'plain text demo' in user guide"
+    ],
+    "message": "Document search completed in simulation mode."
+  },
+  "governance": {
+    "transparency": "Every tool call is logged and saved with an explanation of what happened.",
+    "human_oversight": "High-risk actions require explicit confirmation before execution.",
+    "privacy": "Calendar access is simulated and handled as governed personal data.",
+    "accountability": "Each invocation creates an audit-trailable record for review or correction.",
+    "guideline_reference": "Aligned with EU HLEG Trustworthy AI principles for transparency, oversight, privacy, and accountability."
+  }
+}

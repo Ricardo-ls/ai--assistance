@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-04-14T15:55:48.771448+00:00",
+  "tool_name": "send_email",
+  "risk_level": "high",
+  "environment": "production",
+  "action": "send_confirmed",
+  "description": "Send an email only after explicit user confirmation.",
+  "user_confirmed": true,
+  "parameters": {
+    "to": "bob@example.com",
+    "subject": "Project update",
+    "body": "Hello Bob,\n\nI will submit the report tomorrow.\n\nBest regards,\nAI Assistant"
+  },
+  "result": {
+    "to": "bob@example.com",
+    "subject": "Project update",
+    "body": "Hello Bob,\n\nI will submit the report tomorrow.\n\nBest regards,\nAI Assistant",
+    "status": "sent_in_simulation",
+    "message": "Email send action completed after explicit user confirmation."
+  },
+  "governance": {
+    "transparency": "The assistant records what it understood, which tool it selected, and what was produced.",
+    "human_oversight": "High-risk email requests stop at draft stage until the user explicitly confirms send.",
+    "privacy": "Calendar access is treated as governed personal data and logged for review.",
+    "accountability": "Every invocation produces an audit-trailable record that can be inspected later.",
+    "guideline_reference": "Aligned with EU HLEG Trustworthy AI principles for transparency, oversight, privacy, and accountability."
+  }
+}

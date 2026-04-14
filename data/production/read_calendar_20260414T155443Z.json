@@ -1,0 +1,37 @@
+{
+  "timestamp_utc": "2026-04-14T15:54:43.194674+00:00",
+  "tool_name": "read_calendar",
+  "risk_level": "medium",
+  "environment": "production",
+  "action": "executed",
+  "description": "Read schedule information with privacy-aware governance controls.",
+  "user_confirmed": false,
+  "parameters": {
+    "user": "Alice"
+  },
+  "result": {
+    "user": "Alice",
+    "events": [
+      {
+        "time": "09:00",
+        "title": "Research sync"
+      },
+      {
+        "time": "11:30",
+        "title": "Dataset review"
+      },
+      {
+        "time": "15:00",
+        "title": "Advisor check-in"
+      }
+    ],
+    "message": "Calendar data retrieved with privacy-aware handling."
+  },
+  "governance": {
+    "transparency": "The assistant records what it understood, which tool it selected, and what was produced.",
+    "human_oversight": "High-risk email requests stop at draft stage until the user explicitly confirms send.",
+    "privacy": "Calendar access is treated as governed personal data and logged for review.",
+    "accountability": "Every invocation produces an audit-trailable record that can be inspected later.",
+    "guideline_reference": "Aligned with EU HLEG Trustworthy AI principles for transparency, oversight, privacy, and accountability."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-04-14T13:42:32.637511+00:00",
+  "tool_name": "send_email",
+  "risk_level": "high",
+  "environment": "production",
+  "description": "Send an email only after explicit user confirmation.",
+  "user_confirmed": true,
+  "parameters": {
+    "to": "bob@example.com",
+    "subject": "Status",
+    "body": "Ready to review."
+  },
+  "result": {
+    "to": "bob@example.com",
+    "subject": "Status",
+    "body": "Ready to review.",
+    "status": "queued_in_simulation",
+    "message": "Email sending simulated after explicit user approval."
+  },
+  "governance": {
+    "transparency": "Every tool call is logged and saved with an explanation of what happened.",
+    "human_oversight": "High-risk actions require explicit confirmation before execution.",
+    "privacy": "Calendar access is simulated and handled as governed personal data.",
+    "accountability": "Each invocation creates an audit-trailable record for review or correction.",
+    "guideline_reference": "Aligned with EU HLEG Trustworthy AI principles for transparency, oversight, privacy, and accountability."
+  }
+}
